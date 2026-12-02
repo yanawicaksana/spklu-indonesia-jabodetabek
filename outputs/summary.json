@@ -1,0 +1,298 @@
+{
+  "run_date": "2026-12-02",
+  "params": {
+    "coverage_km": 3,
+    "cell_size_m": 1000,
+    "k_new": 15,
+    "gap_quantile": 0.75
+  },
+  "n_spklu": 1083,
+  "n_kabkota": 13,
+  "total_pop": 35869452.80783653,
+  "n_cells": 5735,
+  "pct_covered_network": 61.71040137940993,
+  "pct_covered_euclid": 81.40531830377142,
+  "pop_covered": 22135183.30031395,
+  "gap_cells": 261,
+  "gap_pop": 3322114.234565735,
+  "gap_pop_threshold": 9590.184284210205,
+  "gap_top_kabkota": {
+    "Kota Depok": 784858.0,
+    "Kota Bekasi": 720870.0,
+    "Kab. Bogor": 326263.0,
+    "Kota Bogor": 296279.0,
+    "Kota Tangerang": 290689.0
+  },
+  "by_kabkota": [
+    {
+      "kabkota": "Kab. Bekasi",
+      "penduduk": 4173822.5,
+      "penduduk_terlayani": 1262610.569,
+      "luas_km2": 1199.0,
+      "jarak_rata2_km": 7.514,
+      "jumlah_spklu": 43,
+      "pct_terlayani": 30.251,
+      "spklu_per_100rb": 1.03
+    },
+    {
+      "kabkota": "Kab. Bogor",
+      "penduduk": 6358450.752,
+      "penduduk_terlayani": 2058286.01,
+      "luas_km2": 2032.0,
+      "jarak_rata2_km": 5.73,
+      "jumlah_spklu": 54,
+      "pct_terlayani": 32.371,
+      "spklu_per_100rb": 0.849
+    },
+    {
+      "kabkota": "Kab. Tangerang",
+      "penduduk": 4555469.442,
+      "penduduk_terlayani": 1707850.939,
+      "luas_km2": 1000.0,
+      "jarak_rata2_km": 4.913,
+      "jumlah_spklu": 86,
+      "pct_terlayani": 37.49,
+      "spklu_per_100rb": 1.888
+    },
+    {
+      "kabkota": "Kota Bogor",
+      "penduduk": 1164075.0,
+      "penduduk_terlayani": 716213.21,
+      "luas_km2": 112.0,
+      "jarak_rata2_km": 2.548,
+      "jumlah_spklu": 15,
+      "pct_terlayani": 61.526,
+      "spklu_per_100rb": 1.289
+    },
+    {
+      "kabkota": "Kota Depok",
+      "penduduk": 2478437.393,
+      "penduduk_terlayani": 1546349.472,
+      "luas_km2": 196.0,
+      "jarak_rata2_km": 2.769,
+      "jumlah_spklu": 33,
+      "pct_terlayani": 62.392,
+      "spklu_per_100rb": 1.331
+    },
+    {
+      "kabkota": "Kota Bekasi",
+      "penduduk": 2984044.289,
+      "penduduk_terlayani": 2134238.782,
+      "luas_km2": 214.0,
+      "jarak_rata2_km": 2.295,
+      "jumlah_spklu": 56,
+      "pct_terlayani": 71.522,
+      "spklu_per_100rb": 1.877
+    },
+    {
+      "kabkota": "Kota Tangerang",
+      "penduduk": 2219819.29,
+      "penduduk_terlayani": 1753463.597,
+      "luas_km2": 177.0,
+      "jarak_rata2_km": 2.007,
+      "jumlah_spklu": 61,
+      "pct_terlayani": 78.991,
+      "spklu_per_100rb": 2.748
+    },
+    {
+      "kabkota": "Kota Tangerang Selatan",
+      "penduduk": 1657048.931,
+      "penduduk_terlayani": 1363970.82,
+      "luas_km2": 164.0,
+      "jarak_rata2_km": 1.893,
+      "jumlah_spklu": 68,
+      "pct_terlayani": 82.313,
+      "spklu_per_100rb": 4.104
+    },
+    {
+      "kabkota": "Jakarta Utara",
+      "penduduk": 1744894.46,
+      "penduduk_terlayani": 1446922.406,
+      "luas_km2": 138.0,
+      "jarak_rata2_km": 1.923,
+      "jumlah_spklu": 100,
+      "pct_terlayani": 82.923,
+      "spklu_per_100rb": 5.731
+    },
+    {
+      "kabkota": "Jakarta Timur",
+      "penduduk": 2924773.504,
+      "penduduk_terlayani": 2684367.865,
+      "luas_km2": 186.0,
+      "jarak_rata2_km": 1.571,
+      "jumlah_spklu": 111,
+      "pct_terlayani": 91.78,
+      "spklu_per_100rb": 3.795
+    },
+    {
+      "kabkota": "Jakarta Barat",
+      "penduduk": 2581197.471,
+      "penduduk_terlayani": 2480848.558,
+      "luas_km2": 124.0,
+      "jarak_rata2_km": 1.292,
+      "jumlah_spklu": 103,
+      "pct_terlayani": 96.112,
+      "spklu_per_100rb": 3.99
+    },
+    {
+      "kabkota": "Jakarta Selatan",
+      "penduduk": 2166430.735,
+      "penduduk_terlayani": 2119072.031,
+      "luas_km2": 143.0,
+      "jarak_rata2_km": 1.087,
+      "jumlah_spklu": 235,
+      "pct_terlayani": 97.814,
+      "spklu_per_100rb": 10.847
+    },
+    {
+      "kabkota": "Jakarta Pusat",
+      "penduduk": 860989.041,
+      "penduduk_terlayani": 860989.041,
+      "luas_km2": 50.0,
+      "jarak_rata2_km": 0.752,
+      "jumlah_spklu": 118,
+      "pct_terlayani": 100.0,
+      "spklu_per_100rb": 13.705
+    }
+  ],
+  "sensitivity": [
+    {
+      "ambang_km": 2,
+      "jaringan_%": 45.32,
+      "garis_lurus_%": 69.68,
+      "selisih_pp": 24.37
+    },
+    {
+      "ambang_km": 3,
+      "jaringan_%": 61.71,
+      "garis_lurus_%": 81.41,
+      "selisih_pp": 19.69
+    },
+    {
+      "ambang_km": 5,
+      "jaringan_%": 79.99,
+      "garis_lurus_%": 90.22,
+      "selisih_pp": 10.23
+    }
+  ],
+  "mclp": {
+    "k": 15,
+    "pct_after": 66.2319174432791,
+    "pop_added": 1621843.070728302,
+    "sites": [
+      {
+        "urutan": 1,
+        "kabkota": "Kota Depok",
+        "lat": -6.39764,
+        "lon": 106.77661,
+        "tambahan_penduduk": 144842.6351776123
+      },
+      {
+        "urutan": 2,
+        "kabkota": "Kota Bekasi",
+        "lat": -6.29729,
+        "lon": 107.02024,
+        "tambahan_penduduk": 128723.0804977417
+      },
+      {
+        "urutan": 3,
+        "kabkota": "Kab. Bogor",
+        "lat": -6.57857,
+        "lon": 106.75012,
+        "tambahan_penduduk": 126317.04893493652
+      },
+      {
+        "urutan": 4,
+        "kabkota": "Kab. Bekasi",
+        "lat": -6.18884,
+        "lon": 107.01079,
+        "tambahan_penduduk": 112097.20110321045
+      },
+      {
+        "urutan": 5,
+        "kabkota": "Jakarta Utara",
+        "lat": -6.1077,
+        "lon": 106.94726,
+        "tambahan_penduduk": 111888.32643890381
+      },
+      {
+        "urutan": 6,
+        "kabkota": "Kota Bekasi",
+        "lat": -6.33359,
+        "lon": 106.98423,
+        "tambahan_penduduk": 109950.21979141235
+      },
+      {
+        "urutan": 7,
+        "kabkota": "Kota Depok",
+        "lat": -6.37042,
+        "lon": 106.80363,
+        "tambahan_penduduk": 109648.07653045654
+      },
+      {
+        "urutan": 8,
+        "kabkota": "Kota Tangerang",
+        "lat": -6.15408,
+        "lon": 106.59509,
+        "tambahan_penduduk": 103895.18635559082
+      },
+      {
+        "urutan": 9,
+        "kabkota": "Kab. Bogor",
+        "lat": -6.44222,
+        "lon": 106.9485,
+        "tambahan_penduduk": 102418.29976654053
+      },
+      {
+        "urutan": 10,
+        "kabkota": "Kota Depok",
+        "lat": -6.43374,
+        "lon": 106.79481,
+        "tambahan_penduduk": 98822.06689834595
+      },
+      {
+        "urutan": 11,
+        "kabkota": "Kota Bekasi",
+        "lat": -6.3428,
+        "lon": 106.93909,
+        "tambahan_penduduk": 96970.5806350708
+      },
+      {
+        "urutan": 12,
+        "kabkota": "Kab. Bogor",
+        "lat": -6.63272,
+        "lon": 106.77744,
+        "tambahan_penduduk": 95728.5961303711
+      },
+      {
+        "urutan": 13,
+        "kabkota": "Kab. Bekasi",
+        "lat": -6.22489,
+        "lon": 107.03803,
+        "tambahan_penduduk": 94772.74728012085
+      },
+      {
+        "urutan": 14,
+        "kabkota": "Kota Bekasi",
+        "lat": -6.24328,
+        "lon": 106.95679,
+        "tambahan_penduduk": 93300.91932678223
+      },
+      {
+        "urutan": 15,
+        "kabkota": "Jakarta Utara",
+        "lat": -6.15287,
+        "lon": 106.95645,
+        "tambahan_penduduk": 92468.08586120605
+      }
+    ]
+  },
+  "findings": [
+    "Dengan 1083 SPKLU, 61.7% penduduk Jabodetabek (22.1 juta dari 35.9 juta) tinggal ≤ 3 km jaringan jalan dari SPKLU.",
+    "Jika memakai radius garis lurus, cakupan tampak 81.4% (selisih 19.7 poin persen). Analisis berbasis radius melebih-lebihkan layanan.",
+    "Cakupan terendah: Kab. Bekasi (30%), Kab. Bogor (32%), Kab. Tangerang (37%).",
+    "Cakupan tertinggi: Jakarta Pusat (100%), Jakarta Selatan (98%), Jakarta Barat (96%).",
+    "Celah prioritas mencakup 261 sel dengan 3.32 juta jiwa, terbesar di Kota Depok, Kota Bekasi, Kab. Bogor.",
+    "Menambah 15 SPKLU di lokasi usulan menaikkan cakupan menjadi 66.2% (+1.62 juta jiwa). Lima lokasi pertama memberi 38% dari total tambahan."
+  ]
+}
